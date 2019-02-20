@@ -1,0 +1,57 @@
+# Database Schema
+
+## users
+| column name      | data type          | details  	                |
+|----------	   |---------------	|-------	                |
+| id 	           | left-aligned  	| not null, primary key 	|
+| username 	   | integer      	| not null, indexed   	        |
+| email 	   | string 	        | not null, indexed, unique    	|
+| password_digest  | string 	        | not null              	|
+| session_token    | string 	        | not null, indexed, unique     |
+| created_at 	   | datetime 	        | not null               	|
+| updated_at 	   | datetime 	        | not null              	|
+
+## projects
+
+|column name   	   | data type          | details 	        |
+|----------	   |---------------	|-------	        |
+| id 	           | integer    	| not null, primary key |
+| writer_id 	   | integer      	| not null, foreign_key, indexed   	|
+| user_id oooooooooooo	   | integer 	        | not null, indexed    	|
+| type             | string 	        | not null       	|
+| created_at 	   | datetime 	        | not null      	|
+| updated_at 	   | datetime 	        | not null      	|
+
+## comments
+
+|column name   	   | data type          | details 	        |
+|----------	   |---------------	|-------	        |
+| id 	           | integer    	| not null, primary key |
+| body 	           | text       	| not null       	|
+| author_id 	   | integer 	        | not null, foreign_key, indexed    	|
+
+## follows (join table)
+
+|column name   	   | data type          | details 	        |
+|----------	   |---------------	|-------	        |
+| id 	           | integer    	| not null, primary key |
+| project_id	   | integer       	| not null, foreign_key, indexed       	|
+| user_id 	   | integer 	        | foreign_key, indexed 	|
+
+## photos
+
+|column name   	   | data type          | details 	        |
+|----------	   |---------------	|-------	        |
+| id 	           | integer    	| not null, primary key |
+| photo_link 	   | string       	| not null       	|
+| user_id 	   | integer 	        | not null, foreign_key, indexed    	|
+| project_id 	   | integer 	        | not null, foreign_key, indexed    	|
+
+## videos
+
+|column name   	   | data type          | details 	        |
+|----------	   |---------------	|-------	        |
+| id 	           | integer    	| not null, primary key |
+| video_link 	   | string       	| not null       	|
+| user_id 	   | integer 	        | not null, foreign_key, indexed    	|
+| project_id 	   | integer 	        | not null, foreign_key, indexed    	|
