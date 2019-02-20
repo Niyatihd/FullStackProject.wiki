@@ -30,7 +30,7 @@
 | author_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
 
-## follows (join table)
+## follows (joins table)
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
