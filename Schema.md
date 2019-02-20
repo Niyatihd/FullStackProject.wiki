@@ -3,7 +3,7 @@
 * [Users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)
 * [Projects](https://github.com/Niyatihd/FullStackProject/wiki/Schema#projects)
 * [Comments](https://github.com/Niyatihd/FullStackProject/wiki/Schema#comments)
-* [Follows](https://github.com/Niyatihd/FullStackProject/wiki/Schema#follows)
+* [Follows](https://github.com/Niyatihd/FullStackProject/wiki/Schema#follows-joins-table)
 * [Photos](https://github.com/Niyatihd/FullStackProject/wiki/Schema#photos)
 * [Videos](https://github.com/Niyatihd/FullStackProject/wiki/Schema#videos)
 
