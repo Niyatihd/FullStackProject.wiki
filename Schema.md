@@ -12,7 +12,7 @@
 | created_at 	   | datetime 	        | not null               	|
 | updated_at 	   | datetime 	        | not null              	|
 
-## projects
+## [projects] https://github.com/Niyatihd/FullStackProject/wiki/Schema#projects
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
