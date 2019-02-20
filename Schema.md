@@ -1,6 +1,8 @@
 # Database Schema
 
-[users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)| column name      | data type          | details  	                |
+[users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)
+
+| column name      | data type          | details  	                |
 |----------	   |---------------	|-------	                |
 | id 	           | left-aligned  	| not null, primary key 	|
 | username 	   | integer      	| not null, indexed   	        |
