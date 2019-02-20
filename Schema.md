@@ -8,6 +8,8 @@
 * [Videos](https://github.com/Niyatihd/FullStackProject/wiki/Schema#videos)
 
 
+## users
+
 | column name      | data type          | details  	                |
 |----------	   |---------------	|-------	                |
 | id 	           | left-aligned  	| not null, primary key 	|
@@ -18,7 +20,7 @@
 | created_at 	   | datetime 	        | not null               	|
 | updated_at 	   | datetime 	        | not null              	|
 
-## [projects](https://github.com/Niyatihd/FullStackProject/wiki/Schema#projects)
+## projects
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
