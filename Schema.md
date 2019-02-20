@@ -1,6 +1,6 @@
 # Database Schema
 
-[# users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)
+## [users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)
 
 | column name      | data type          | details  	                |
 |----------	   |---------------	|-------	                |
