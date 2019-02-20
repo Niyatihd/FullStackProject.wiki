@@ -38,6 +38,10 @@
 | project_id	   | integer       	| not null, foreign_key, indexed       	|
 | user_id 	   | integer 	        | foreign_key, indexed 	|
 
+users & projects: joins table for many to many relationship,
+* A user can follow many projects
+* A project can have many users
+
 ## photos
 
 |column name   	   | data type          | details 	        |
