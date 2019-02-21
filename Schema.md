@@ -26,6 +26,7 @@
 |----------	   |---------------	|-------	        |
 | id 	           | integer    	| not null, primary key |
 | writer_id 	   | integer      	| not null, foreign_key, indexed   	|
+| name             | string 	        | not null, indexed    	|
 | type             | string 	        | not null       	|
 | created_at 	   | datetime 	        | not null      	|
 | updated_at 	   | datetime 	        | not null      	|
