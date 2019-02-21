@@ -29,6 +29,21 @@
             videoUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
         }
     }
+    comments: {
+        40: {
+            id: 40,
+            body: "Thanks for tutorial on petronus charm, it was ver helpful",
+            author_id: 10,
+            project_id: 2,
+        },
+        44: {
+            id: 44,
+            body: "Where can we get teatree oil to make poly juice potion?",
+            author_id: 17,
+            project_id: 1,
+        }
+        }
+    }
 }
 ```
 
