@@ -1,5 +1,5 @@
 # FSP Live
 
-* ## [Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
+* ### [Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
 
-* ## [State Shape](https://github.com/Niyatihd/FullStackProject/wiki/State-Shape)
+* ### [State Shape](https://github.com/Niyatihd/FullStackProject/wiki/State-Shape)
