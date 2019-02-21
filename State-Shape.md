@@ -42,6 +42,17 @@
             author_id: 17,
             project_id: 1,
         }
+    },
+    follows: {
+        1: {
+            id: 1,
+            author_id: 5,
+            project_id: 2,
+        },
+        2: {
+            id: 2,
+            author_id: 18,
+            project_id: 1,
         }
     }
 }
