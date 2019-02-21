@@ -8,7 +8,7 @@
 * [Videos](https://github.com/Niyatihd/FullStackProject/wiki/Schema#videos)
 
 
-## users
+## `users`
 
 | column name      | data type          | details  	                |
 |----------	   |---------------	|-------	                |
