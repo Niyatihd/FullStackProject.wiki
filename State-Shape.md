@@ -55,6 +55,18 @@
             project_id: 1,
         }
     }
+ },
+ session: {
+    currentUser: 1
+ },
+ ui: {
+    modalOpen: true
+ },
+ errors: {
+    userErrors: [],
+    sessionErrors: [],
+    postErrors: []
+ }
 }
 ```
 
