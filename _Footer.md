@@ -1,1 +1,1 @@
- 
+[Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
