@@ -20,6 +20,8 @@
 | created_at 	   | datetime 	        | not null               	|
 | updated_at 	   | datetime 	        | not null              	|
 
+Associations: has_many: :projects, has_many: project_comments
+
 ## projects
 
 |column name   	   | data type          | details 	        |
@@ -31,6 +33,8 @@
 | created_at 	   | datetime 	        | not null      	|
 | updated_at 	   | datetime 	        | not null      	|
 
+Associations: belongs_to: :author, has_many: :users, has_many: comments
+
 ## comments
 
 |column name   	   | data type          | details 	        |
@@ -39,6 +43,8 @@
 | body 	           | text       	| not null       	|
 | author_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
+
+Associations: belongs_to: :author, belongs_to: :project
 
 ## follows (joins table)
 
