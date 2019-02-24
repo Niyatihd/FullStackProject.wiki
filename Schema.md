@@ -58,7 +58,7 @@ users & projects: joins table for many to many relationship,
 * A user can follow many projects
 * A project can have many users
 
-Photos and Videos in Active storage
+> # Photos and Videos in Active storage
 
 ## `photos`
 
