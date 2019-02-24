@@ -1,5 +1,7 @@
 # Database Schema
-## Tables
+> ## Tables
+
+***
 * [Users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)
 * [Projects](https://github.com/Niyatihd/FullStackProject/wiki/Schema#projects)
 * [Comments](https://github.com/Niyatihd/FullStackProject/wiki/Schema#comments)
@@ -77,3 +79,5 @@ users & projects: joins table for many to many relationship,
 | video_link 	   | string       	| not null       	|
 | user_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
+
+***
