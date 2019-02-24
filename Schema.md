@@ -22,7 +22,7 @@
 
 Associations: has_many: :projects, has_many: project_comments
 
-## projects
+## `projects`
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
@@ -35,7 +35,7 @@ Associations: has_many: :projects, has_many: project_comments
 
 Associations: belongs_to: :author, has_many: :users, has_many: comments
 
-## comments
+## `comments`
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
@@ -46,7 +46,7 @@ Associations: belongs_to: :author, has_many: :users, has_many: comments
 
 Associations: belongs_to: :author, belongs_to: :project
 
-## follows (joins table)
+## `follows` (joins table)
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
@@ -58,7 +58,9 @@ users & projects: joins table for many to many relationship,
 * A user can follow many projects
 * A project can have many users
 
-## photos
+Photos and Videos in Active storage
+
+## `photos`
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
@@ -67,7 +69,7 @@ users & projects: joins table for many to many relationship,
 | user_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
 
-## videos
+## `videos`
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
