@@ -18,9 +18,10 @@
 | created_at 	   | datetime 	        | not null               	|
 | updated_at 	   | datetime 	        | not null              	|
 
-Associations: * has_many: :follows, 
-              * has_many: :projects, through: :follows, source: :project
-              * has_many: :project_comments
+Associations: 
+* has_many: :follows, 
+* has_many: :projects, through: :follows, source: :project
+* has_many: :project_comments
 
 ## `projects`
 
