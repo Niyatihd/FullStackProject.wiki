@@ -1,7 +1,6 @@
-# Database Schema
-> ## Tables
+> # Database Schema
+## Tables
 
-***
 * [Users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)
 * [Projects](https://github.com/Niyatihd/FullStackProject/wiki/Schema#projects)
 * [Comments](https://github.com/Niyatihd/FullStackProject/wiki/Schema#comments)
@@ -61,6 +60,10 @@ users & projects: joins table for many to many relationship,
 * A project can have many users
 
 > # Photos and Videos in Active storage
+
+
+***
+
 
 ## `photos`
 
