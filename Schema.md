@@ -34,10 +34,11 @@ Associations:
 | created_at 	   | datetime 	        | not null      	|
 | updated_at 	   | datetime 	        | not null      	|
 
-Associations: * belongs_to: :author, 
-              * has_many: :follows
-              * has_many: :users, through: :follows, source: :user
-              * has_many: :comments
+Associations: 
+* belongs_to: :author, 
+* has_many: :follows
+* has_many: :users, through: :follows, source: :user
+* has_many: :comments
 
 ## `comments`
 
@@ -48,8 +49,9 @@ Associations: * belongs_to: :author,
 | author_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
 
-Associations: * belongs_to: :author, 
-              * belongs_to: :project
+Associations: 
+* belongs_to: :author, 
+* belongs_to: :project
 
 ## `follows` (joins table)
 
@@ -59,8 +61,9 @@ Associations: * belongs_to: :author,
 | project_id	   | integer       	| not null, foreign_key, indexed       	|
 | user_id 	   | integer 	        | foreign_key, indexed 	|
 
-Associations: * belongs_to: :user, 
-              * belongs_to: :project
+Associations: 
+* belongs_to: :user, 
+* belongs_to: :project
 
 > # Photos and Videos in Active storage
 
