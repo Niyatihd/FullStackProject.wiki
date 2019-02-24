@@ -18,20 +18,25 @@
 | created_at 	   | datetime 	        | not null               	|
 | updated_at 	   | datetime 	        | not null              	|
 
-Associations: has_many: :projects, has_many: project_comments
+Associations: has_many: :follows, 
+              has_many: :projects, through: :follows, source: :project
+              has_many: :project_comments
 
 ## `projects`
 
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
 | id 	           | integer    	| not null, primary key |
-| writer_id 	   | integer      	| not null, foreign_key, indexed   	|
+| user_id 	   | integer      	| not null, foreign_key, indexed   	|
 | name             | string 	        | not null, indexed    	|
 | type             | string 	        | not null       	|
 | created_at 	   | datetime 	        | not null      	|
 | updated_at 	   | datetime 	        | not null      	|
 
-Associations: belongs_to: :author, has_many: :users, has_many: comments
+Associations: belongs_to: :author, 
+              has_many: :follows
+              has_many: :users, through: :follows, source: :user
+              has_many: :comments
 
 ## `comments`
 
@@ -42,7 +47,8 @@ Associations: belongs_to: :author, has_many: :users, has_many: comments
 | author_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
 
-Associations: belongs_to: :author, belongs_to: :project
+Associations: belongs_to: :author, 
+              belongs_to: :project
 
 ## `follows` (joins table)
 
@@ -52,9 +58,8 @@ Associations: belongs_to: :author, belongs_to: :project
 | project_id	   | integer       	| not null, foreign_key, indexed       	|
 | user_id 	   | integer 	        | foreign_key, indexed 	|
 
-users & projects: joins table for many to many relationship,
-* A user can follow many projects
-* A project can have many users
+Associations: belongs_to: :user, 
+              belongs_to: :project
 
 > # Photos and Videos in Active storage
 
