@@ -10,7 +10,7 @@
 
 | column name      | data type          | details  	                |
 |----------	   |---------------	|-------	                |
-| id 	           | left-aligned  	| not null, primary key 	|
+| id 	           | integer      	| not null, primary key 	|
 | username 	   | integer      	| not null, indexed   	        |
 | email 	   | string 	        | not null, indexed, unique    	|
 | password_digest  | string 	        | not null              	|
@@ -30,7 +30,6 @@ Associations:
 | id 	           | integer    	| not null, primary key |
 | user_id 	   | integer      	| not null, foreign_key, indexed   	|
 | name             | string 	        | not null, indexed    	|
-| type             | string 	        | not null       	|
 | created_at 	   | datetime 	        | not null      	|
 | updated_at 	   | datetime 	        | not null      	|
 
@@ -65,28 +64,7 @@ Associations:
 * belongs_to: :user, 
 * belongs_to: :project
 
-> # Photos and Videos in Active storage
+### Photos and Videos in Active storage
 
 
-***
 
-
-## `photos`
-
-|column name   	   | data type          | details 	        |
-|----------	   |---------------	|-------	        |
-| id 	           | integer    	| not null, primary key |
-| photo_link 	   | string       	| not null       	|
-| user_id 	   | integer 	        | not null, foreign_key, indexed    	|
-| project_id 	   | integer 	        | not null, foreign_key, indexed    	|
-
-## `videos`
-
-|column name   	   | data type          | details 	        |
-|----------	   |---------------	|-------	        |
-| id 	           | integer    	| not null, primary key |
-| video_link 	   | string       	| not null       	|
-| user_id 	   | integer 	        | not null, foreign_key, indexed    	|
-| project_id 	   | integer 	        | not null, foreign_key, indexed    	|
-
-***
