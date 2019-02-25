@@ -1,5 +1,4 @@
-## Wizardables Proposal
-
+## Wizardables Proposal 
   [Wizardables Heroku]()
 
 * [MVP list](https://github.com/Niyatihd/FullStackProject/wiki/MVP-List)
@@ -7,3 +6,5 @@
 * [Sample State Shape](https://github.com/Niyatihd/FullStackProject/wiki/State-Shape)
 * [Frontend Routes and Components](https://github.com/Niyatihd/FullStackProject/wiki/Frontend-Routes)
 * [Backend Routes](https://github.com/Niyatihd/FullStackProject/wiki/Backend-Routes)
+
+![](https://media.giphy.com/media/5mJlJpVgPN6qQ/giphy.gif)
