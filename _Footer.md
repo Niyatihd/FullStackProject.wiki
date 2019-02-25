@@ -1,4 +1,4 @@
-# FSP Live
+## Wizardable Live
 
 * ### [Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
 
