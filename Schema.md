@@ -58,7 +58,7 @@ Associations:
 |----------	   |---------------	|-------	        |
 | id 	           | integer    	| not null, primary key |
 | project_id	   | integer       	| not null, foreign_key, indexed       	|
-| user_id 	   | integer 	        | foreign_key, indexed 	|
+| user_id 	   | integer 	        | not null, foreign_key, indexed 	|
 
 Associations: 
 * belongs_to: :user, 
