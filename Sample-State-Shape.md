@@ -15,7 +15,7 @@
     projects: {
         1: {
             id: 1,
-            writerId: 2,
+            authorId: 2,
             name: "poly juice potion",
             type: "potion",
 
