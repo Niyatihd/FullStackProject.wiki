@@ -33,7 +33,7 @@ Associations:
 | created_at 	   | datetime 	        | not null      	|
 | updated_at 	   | datetime 	        | not null      	|
 
-* user_id references users
+* user_id references `users`
 
 Associations: 
 * belongs_to: :author, 
@@ -50,8 +50,8 @@ Associations:
 | author_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
 
-* project_id references projects
-* author_id references users
+* project_id references `projects`
+* author_id references `users`
 
 Associations: 
 * belongs_to: :author, 
@@ -65,8 +65,8 @@ Associations:
 | project_id	   | integer       	| not null, foreign_key, indexed       	|
 | user_id 	   | integer 	        | not null, foreign_key, indexed 	|
 
-* project_id references projects
-* user_id references users
+* project_id references `projects`
+* user_id references `users`
 * index on [:project_id, :user_id], unique: true
 
 Associations: 
