@@ -10,21 +10,34 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
+* `/`
   * intro
-* /login
+
+* `/login`
   * SessionForm
-* /signup
+
+* `/signup`
   * SessionForm
-* /projects
+
+* `/projects`
   * ProjectIndex
     * ProjectIndexItem
-* /projects/:project_id
-  * ProjectShow / ProjectDestroy
-* /projects/new
-  * ProjectForm
-* /projects/:projectId
-  * ProjectEdit
 
-* comments - NEED REVIEW
+* `/projects/:project_id`
+  * ProjectShow
+  * ProjectDestroy 
+  * CommentIndex
+  * CommentDestroy
 
+* `/projects/new`
+  * ProjectNewForm
+
+* `/projects/:projectId`
+  * ProjectEditForm
+
+###comments - NEED REVIEW
+* `/comments/:projectId`
+  * CommentNewForm
+
+* `/comments/:projectId`
+  * CommentEditForm
