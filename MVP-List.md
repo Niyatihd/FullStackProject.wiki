@@ -16,15 +16,15 @@ Wizardables is a place that lets you explore, document, and share your creations
 * Logged in users can DELETE owned projects
 * Users can view(READ) a list of projects
 
-### 4. Media (~date, 2 days)
-* Logged in users can add pictures to projects created by them
-* Logged in users can add videos to projects created by them
-
-### 5. Comments (~date, 2 days)
+### 4. Comments (~date, 2 days)
 * Logged in users can comment(CREATE) on projects
 * Logged in users can EDIT their own comment on projects
 * Logged in users can DELETE their own comment on projects
 * Logged in users can view(READ) all the project comments
+
+### 5. Media (~date, 2 days)
+* Logged in users can add pictures to projects created by them
+* Logged in users can add videos to projects created by them
 
 ### 6. Search by keywords (~date, 2 days)
 * Users can search projects through keywords
