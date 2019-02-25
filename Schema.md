@@ -33,6 +33,8 @@ Associations:
 | created_at 	   | datetime 	        | not null      	|
 | updated_at 	   | datetime 	        | not null      	|
 
+* user_id references users
+
 Associations: 
 * belongs_to: :author, 
 * has_many: :follows
@@ -60,11 +62,15 @@ Associations:
 | project_id	   | integer       	| not null, foreign_key, indexed       	|
 | user_id 	   | integer 	        | not null, foreign_key, indexed 	|
 
+* project_id references projects
+* user_id references users
+* index on [:project_id, :user_id], unique: true
+
 Associations: 
 * belongs_to: :user, 
 * belongs_to: :project
 
-### Photos and Videos in Active storage
+## Photos and Videos in Active storage
 
 
 
