@@ -1,6 +1,6 @@
-## Frontend Routes and Components
+# Frontend Routes and Components
 
-Our components are organized as follows:
+### Our components are organized as follows:
 
 * Root
   * App
@@ -8,7 +8,7 @@ Our components are organized as follows:
     * (main component goes here)
     * Footer
 
-The following routes, defined in App, will render components between NavBar and Footer.
+### The following routes, defined in App, will render components between NavBar and Footer.
 
 * `/`
   * intro
@@ -25,9 +25,11 @@ The following routes, defined in App, will render components between NavBar and 
 
 * `/projects/:project_id`
   * ProjectShow
-  * ProjectDestroy 
-  * CommentIndex
-  * CommentDestroy
+  * ProjectDestroy
+  * `/comments` 
+    * CommentIndex
+      * CommentIndexItem
+    * CommentDestroy
 
 * `/projects/new`
   * ProjectNewForm
@@ -35,7 +37,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/projects/:projectId`
   * ProjectEditForm
 
-### comments - NEED REVIEW
+### comments - NEEDS REVIEW
 * `/comments/:projectId`
   * CommentNewForm
 
