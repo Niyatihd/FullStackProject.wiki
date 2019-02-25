@@ -14,4 +14,13 @@ Wizardables is a place that lets you explore, document, and share your creations
 ### 3. Projects (~date, 2 days)
        * Logged in users can create projects
        * Users can view a list of projects
-       * Logged in users can comment on existing chirps
+
+### 4. Media (~date, 2 days)
+       * Logged in users can add pictures to projects created by them
+       * Logged in users can add videos to projects created by them
+
+### 5. Comments (~date, 2 days)
+       * Logged in users can create projects
+       * Logged in users can add pictures and videos to projects created by them
+       * Users can view a list of projects
+       
