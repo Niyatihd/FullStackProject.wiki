@@ -1,5 +1,5 @@
 > # Database Schema
-## Tables
+## `Tables`
 
 * [Users](https://github.com/Niyatihd/FullStackProject/wiki/Schema#users)
 * [Projects](https://github.com/Niyatihd/FullStackProject/wiki/Schema#projects)
