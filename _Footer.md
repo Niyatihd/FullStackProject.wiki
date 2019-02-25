@@ -1,5 +1,6 @@
 ## Wizardables Proposal 
-  [Wizardables Heroku]()
+  [Wizardables Heroku]() 
+  <img src="https://media.giphy.com/media/5mJlJpVgPN6qQ/giphy.gif" width="300" height="300" align="right"/>
 
 * [MVP list](https://github.com/Niyatihd/FullStackProject/wiki/MVP-List)
 * [Database Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
@@ -7,4 +8,5 @@
 * [Frontend Routes and Components](https://github.com/Niyatihd/FullStackProject/wiki/Frontend-Routes)
 * [Backend Routes](https://github.com/Niyatihd/FullStackProject/wiki/Backend-Routes)
 
-![](https://media.giphy.com/media/5mJlJpVgPN6qQ/giphy.gif)
+
+
