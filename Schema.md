@@ -50,6 +50,9 @@ Associations:
 | author_id 	   | integer 	        | not null, foreign_key, indexed    	|
 | project_id 	   | integer 	        | not null, foreign_key, indexed    	|
 
+* project_id references projects
+* author_id references users
+
 Associations: 
 * belongs_to: :author, 
 * belongs_to: :project
