@@ -35,7 +35,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/projects/:projectId`
   * ProjectEditForm
 
-###comments - NEED REVIEW
+### comments - NEED REVIEW
 * `/comments/:projectId`
   * CommentNewForm
 
