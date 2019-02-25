@@ -1,4 +1,6 @@
-## Wizardable Live
+## Wizardable Proposal
+
+[Wizardable Heroku]
 
 * MVP list
 * [Database Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
