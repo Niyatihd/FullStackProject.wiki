@@ -25,5 +25,6 @@ Wizardables is a place that lets you explore, document, and share your creations
        * Users can view a list of projects
 
 ### 6. Search by keywords (~date, 2 days)
-       * Users can search projects by keywords in `Search`.
+       * Users can search projects through keywords
 
+### 7. Production README (~date, 0.5 days)
