@@ -1,7 +1,7 @@
 ## Wizardables Proposal 
+  <img src="https://media.giphy.com/media/5mJlJpVgPN6qQ/giphy.gif" width="400" height="300" align="right"/>
   [Wizardables Heroku]() 
-  <img src="https://media.giphy.com/media/5mJlJpVgPN6qQ/giphy.gif" width="300" height="300" align="right"/>
-
+  
 * [MVP list](https://github.com/Niyatihd/FullStackProject/wiki/MVP-List)
 * [Database Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
 * [Sample State Shape](https://github.com/Niyatihd/FullStackProject/wiki/State-Shape)
