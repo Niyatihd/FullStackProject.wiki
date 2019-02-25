@@ -19,7 +19,12 @@ The following routes, defined in App, will render components between NavBar and 
 * /projects
   * ProjectIndex
     * ProjectIndexItem
+* /projects/:project_id
+  * ProjectShow / ProjectDestroy
 * /projects/new
   * ProjectForm
 * /projects/:projectId
-  * ProjectShow / ProjectDelete / ProjectEdit
+  * ProjectEdit
+
+* comments - NEED REVIEW
+
