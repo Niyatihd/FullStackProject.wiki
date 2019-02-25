@@ -23,4 +23,7 @@ Wizardables is a place that lets you explore, document, and share your creations
        * Logged in users can create projects
        * Logged in users can add pictures and videos to projects created by them
        * Users can view a list of projects
-       
+
+### 6. Search by keywords (~date, 2 days)
+       * Users can search projects by keywords in `Search`.
+
