@@ -1,5 +1,6 @@
 ## Wizardables Proposal 
   <img src="https://media.giphy.com/media/5mJlJpVgPN6qQ/giphy.gif" width="350" height="300" align="right"/>
+
   [Wizardables Heroku]() 
   
 * [MVP list](https://github.com/Niyatihd/FullStackProject/wiki/MVP-List)
