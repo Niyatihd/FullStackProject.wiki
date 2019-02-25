@@ -1,7 +1,7 @@
 ### About Us
 Wizardables is a place that lets you explore, document, and share your creations relating to the enchanted world of Harry Potter that can be viewed and followed by other users.
 
-> MVP list
+> ## MVP list
 
 ### 1. Hosting on Heroku(~date)
 
