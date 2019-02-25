@@ -19,9 +19,11 @@
 | `updated_a`t 	   | datetime 	        | not null              	|
 
 Associations: 
-* has_many: :follows, 
-* has_many: :projects, through: :follows, source: :project
-* has_many: :project_comments
+* `has_many: :follows`, 
+* `has_many: :projects,` 
+
+   `through: :follows, source: :project`
+* `has_many: :project_comments`
 
 ## `projects`
 
@@ -33,13 +35,15 @@ Associations:
 | `created_at` 	   | datetime 	        | not null      	|
 | `updated_at` 	   | datetime 	        | not null      	|
 
-* user_id references `users`
+* `user_id` references `users`
 
 Associations: 
-* belongs_to: :author, 
-* has_many: :follows
-* has_many: :users, through: :follows, source: :user
-* has_many: :comments
+* `belongs_to: :author`, 
+* `has_many: :follows`
+* `has_many: :users,`
+     
+     `through: :follows, source: :user`
+* `has_many: :comments`
 
 ## `comments`
 
@@ -50,12 +54,12 @@ Associations:
 | `author_id` 	   | integer 	        | not null, foreign_key, indexed    	|
 | `project_id` 	   | integer 	        | not null, foreign_key, indexed    	|
 
-* project_id references `projects`
-* author_id references `users`
+* `project_id` references `projects`
+* `author_id` references `users`
 
 Associations: 
-* belongs_to: :author, 
-* belongs_to: :project
+* `belongs_to: :author`, 
+* `belongs_to: :project`
 
 ## `follows` (joins table)
 
@@ -65,13 +69,13 @@ Associations:
 | `project_id`	   | integer       	| not null, foreign_key, indexed       	|
 | `user_id` 	   | integer 	        | not null, foreign_key, indexed 	|
 
-* project_id references `projects`
-* user_id references `users`
-* index on [:project_id, :user_id], unique: true
+* `project_id` references `projects`
+* `user_id` references `users`
+* index on [`:project_id, :user_id], unique: true`
 
 Associations: 
-* belongs_to: :user, 
-* belongs_to: :project
+* `belongs_to: :user`, 
+* `belongs_to: :project`
 
 ## Photos and Videos in Active storage
 
