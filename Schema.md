@@ -71,7 +71,7 @@ Associations:
 
 * `project_id` references `projects`
 * `user_id` references `users`
-* index on [`:project_id, :user_id], unique: true`
+* index on `[:project_id, :user_id], unique: true`
 
 Associations: 
 * `belongs_to: :user`, 
