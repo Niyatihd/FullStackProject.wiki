@@ -1,6 +1,6 @@
-## Wizardable Proposal
+## Wizardables Proposal
 
-  [Wizardable Heroku]()
+  [Wizardables Heroku]()
 
 * [MVP list](https://github.com/Niyatihd/FullStackProject/wiki/MVP-List)
 * [Database Schema](https://github.com/Niyatihd/FullStackProject/wiki/Schema) 
