@@ -20,4 +20,4 @@
 * POST /api/projects/:project_id/comments - view all comments OR comment on the project (comment_new/create)
 * DELETE /api/projects/:project_id/comments - delete a comment (comment_destroy)
 * Note: comments does not include a GET route because we will have these routes render the 
-  api/projects/show.json.jbuilder view. See `[Sample State Shape](https://github.com/Niyatihd/FullStackProject/wiki/Sample-State-Shape)`.
+  api/projects/show.json.jbuilder view. See [Sample State Shape](https://github.com/Niyatihd/FullStackProject/wiki/Sample-State-Shape).
