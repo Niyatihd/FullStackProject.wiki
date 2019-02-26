@@ -22,11 +22,11 @@ Wizardables is a place that lets you explore, document, and share your creations
 * Logged in users can DELETE their own comment on projects
 * Logged in users can view(READ) all the project comments
 
-### 5. Media (03/06/2019, 2 days)
+### 5. Media (03/06/2019, 1.5 days)
 * Logged in users can add pictures to projects created by them
 * Logged in users can add videos to projects created by them
 
-### 6. Search by keywords (03/08/2019, 2 days)
+### 6. Search by keywords (03/07/2019, 1 day)
 * Users can search projects through keywords
 
-### 7. Production README (~date, 0.5 days)
+### 7. Production README (03/07/2019, 0.5 days)
