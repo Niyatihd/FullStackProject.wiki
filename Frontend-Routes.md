@@ -1,14 +1,20 @@
 # Frontend Routes and Components
 
-### Our components are organized as follows:
+## Components tree:
 
 * Root
   * App
     * NavBar
+      * logout
+      * search bar
+      * link to projects
     * (main component goes here)
     * Footer
+      * github
+      * linkedIn
+      * AboutUS, etc.,
 
-### The following routes, defined in App, will render components between NavBar and Footer.
+### Routes to be render components between NavBar and Footer.
 
 * `/`
   * intro
