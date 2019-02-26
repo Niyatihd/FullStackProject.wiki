@@ -31,21 +31,18 @@
 
 * `/projects/:project_id`
   * ProjectShow
-  * ProjectDestroy
-  * `/comments` 
-    * CommentIndex
-      * CommentIndexItem
-    * CommentDestroy
+  * ProjectDestroy 
+  * CommentIndex
+    * CommentIndexItem
+  * CommentNewForm
+  * CommentEditForm
+  * CommentDestroy
 
 * `/projects/new`
   * ProjectNewForm
 
+
+### Bonus:
 * `/projects/:projectId`
   * ProjectEditForm
 
-### comments - NEEDS REVIEW
-* `/comments/:projectId`
-  * CommentNewForm
-
-* `/comments/:projectId`
-  * CommentEditForm
