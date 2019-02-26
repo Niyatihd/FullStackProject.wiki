@@ -11,10 +11,11 @@ Wizardables is a place that lets you explore, document, and share your creations
 * Users can't use certain features without logging in (creating chirps & likes)
 
 ### 3. Projects (03/02/2019, 2 days)
+* Users can view(READ) a list of projects - (no login required)
 * Logged in users can CREATE projects
 * Logged in users can EDIT owned projects
 * Logged in users can DELETE owned projects
-* Users can view(READ) a list of projects
+
 
 ### 4. Comments (03/04/2019, 1.5 days)
 * Logged in users can comment(CREATE) on projects
