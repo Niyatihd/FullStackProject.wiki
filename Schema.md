@@ -31,11 +31,13 @@ Associations:
 |----------	   |---------------	|-------	        |
 | `id` 	           | integer    	| not null, primary key |
 | `author_id` 	   | integer      	| not null, foreign_key, indexed   	|
-| `title`           | string 	        | not null, indexed    	|
+| `title`          | string 	        | not null, indexed, unique    	|
+| `description`    | text 	        | not null, indexed    	|
 | `created_at` 	   | datetime 	        | not null      	|
 | `updated_at` 	   | datetime 	        | not null      	|
 
 * `author_id` references `users`
+* index on `:title, unique: true`
 
 Associations: 
 * `belongs_to: :author` 
@@ -44,6 +46,19 @@ Associations:
      
      `through: :follows, source: :user`
 * `has_many: :comments`
+
+## `steps`
+
+|column name   	   | data type          | details 	        |
+|----------	   |---------------	|-------	        |
+| `id` 	           | integer    	| not null, primary key |
+| `title` 	   | string     	| not null, indexed     |
+| `description`	   | text       	| not null              |
+| `project_id` 	   | integer 	        | not null, foreign_key, indexed 	|
+
+* `project_id` references `projects`
+* index on `:project_id`
+* index on `:title`
 
 ## `comments`
 
