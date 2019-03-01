@@ -45,6 +45,7 @@ Associations:
 * `has_many: :users,`
      
      `through: :follows, source: :user`
+* `has_many: :steps,`
 * `has_many: :comments`
 
 ## `steps`
@@ -59,6 +60,9 @@ Associations:
 * `project_id` references `projects`
 * index on `:project_id`
 * index on `:title`
+
+Associations: 
+* `belongs_to: project` 
 
 ## `comments`
 
