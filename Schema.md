@@ -31,7 +31,7 @@ Associations:
 |----------	   |---------------	|-------	        |
 | `id` 	           | integer    	| not null, primary key |
 | `author_id` 	   | integer      	| not null, foreign_key, indexed   	|
-| `name`           | string 	        | not null, indexed    	|
+| `title`           | string 	        | not null, indexed    	|
 | `created_at` 	   | datetime 	        | not null      	|
 | `updated_at` 	   | datetime 	        | not null      	|
 
