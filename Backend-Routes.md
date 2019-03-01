@@ -16,7 +16,7 @@
 * PATCH `/api/projects/:id` - edit a project (project_edit/update)
 * DELETE `/api/projects/:id` - remove a project (project_destroy)
 
-### comments - NEED REVIEW
+### comments
 * POST `/api/projects/:project_id/:comment_id` - comment on the project (comment_new/create)
 * DELETE `/comments/:comment_id` - delete a comment (comment_destroy)
 * Note: comments does not include a GET route because we will have these routes render the 
