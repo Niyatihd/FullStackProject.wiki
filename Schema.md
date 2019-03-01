@@ -54,12 +54,13 @@ Associations:
 |----------	   |---------------	|-------	        |
 | `id` 	           | integer    	| not null, primary key |
 | `title` 	   | string     	| not null, indexed     |
-| `description`	   | text       	| not null              |
+| `description`	   | text       	| not null, indexed              |
 | `project_id` 	   | integer 	        | not null, foreign_key, indexed 	|
 
 * `project_id` references `projects`
 * index on `:project_id`
 * index on `:title`
+* index on `:description`
 
 Associations: 
 * `belongs_to: project` 
