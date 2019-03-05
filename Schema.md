@@ -19,8 +19,9 @@
 | `updated_at` 	   | datetime 	        | not null              	|
 
 Associations: 
+* `has_many: :authored_projects`
 * `has_many: :follows` 
-* `has_many: :projects,` 
+* `has_many: :followed_projects,` 
 
    `through: :follows, source: :project`
 * `has_many: :project_comments`
