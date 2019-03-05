@@ -70,7 +70,7 @@ Associations:
 |column name   	   | data type          | details 	        |
 |----------	   |---------------	|-------	        |
 | `id` 	           | integer    	| not null, primary key |
-| `body` 	   | text       	| not null       	|
+| `body` 	   | text       	| not null, indexed      	|
 | `author_id` 	   | integer 	        | not null, foreign_key, indexed    	|
 | `project_id` 	   | integer 	        | not null, foreign_key, indexed    	|
 
